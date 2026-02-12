@@ -1,0 +1,38 @@
+# Build
+build/
+out/
+cmake-build-*/
+*.exe
+*.out
+*.app
+a.out
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Compilers / IDEs
+.vs/
+.vscode/
+*.suo
+*.user
+*.sln
+*.vcxproj*
+*.vcproj
+.idea/
+*.swp
+*.swo
+*~
+
+# Generated output
+*.vtk
+output_*.vtk
+output_finale.vtk
+
+# OS
+.DS_Store
+Thumbs.db
