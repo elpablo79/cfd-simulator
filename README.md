@@ -63,3 +63,7 @@ This creates `output_500.vtk`, `output_1000.vtk`, … and `output_finale.vtk`.
 - `src/grid.hpp`, `src/grid.cpp`: 2D grid and obstacle mask.
 - `src/lbm.hpp`, `src/lbm.cpp`: D2Q9 LBM (BGK collision, streaming, bounce-back, inlet/outlet).
 - `src/main.cpp`: time loop and VTK export.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
